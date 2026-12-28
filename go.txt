@@ -1,0 +1,45 @@
+1. go mod init unserinput  
+2. go env
+3. go build
+6. GOOS="windows" go build
+
+----- Types -----
+
+String
+Bool
+Integer - uint8, uint64, int8, int64, uintptr
+Floating - float32, float64
+Complex
+
+Array
+Slices
+Maps
+Structs
+Pointers
+
+Functions
+Channels
+
+
+----- Memory Management -----
+
+memory allocation and deallocation happens automatically
+
+1. new()
+
+- allocate memory but not INIT
+- you will get a memory address
+- zeroed storage
+
+
+2. make()
+
+- allocate memory and INIT
+- you will get a memory address
+- non-zeroed storage
+
+
+garbage collection automatically
+
+
+Builder in strings
